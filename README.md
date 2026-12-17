@@ -12,3 +12,5 @@ Run it with Node 22.18 or later:
 ```sh
 node main.ts
 ```
+
+Bounty: https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9
